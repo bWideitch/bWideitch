@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "login": "bWideitch",
+  "seed": "#8C605B",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Wild Wide",
+    "subtitle": "I'm a Roblox Exploiter, owner of Wild Hub Prime and i also make small scripts",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Brazil"
+      },
+      {
+        "icon": "code",
+        "label": "Lua × LuaU"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer"
+      },
+      {
+        "icon": "code",
+        "label": "Better than aabbaaii"
+      },
+      {
+        "icon": "mobile",
+        "label": "Mobile scripter"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:lua",
+            "label": "Lua"
+          },
+          {
+            "icon": "brand:luau",
+            "label": "LuaU"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:github",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:gnometerminal",
+            "label": "Termux"
+          },
+          {
+            "icon": "brand:react",
+            "label": "Arceus X"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {
+      "WildHubPrime": {
+        "text": "Wild Hub but Prime yk?",
+        "icon": "local_fire_department"
+      },
+      "roblox-tests": {
+        "text": "small open source scripts, you may find gems here, happy skidding!",
+        "icon": "labs"
+      }
+    },
+    "empty": "Another random repo i create when im prob drunk",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:tiktok",
+        "url": "https://tiktok.com/@wwabubuia "
+      },
+      {
+        "icon": "brand:youtube",
+        "url": "https://www.youtube.com/@WildWidePrime"
+      }
+    ],
+    "variant": "chip",
+    "fill": "brand",
+    "card": true
+  },
+  "buttons": {
+    "items": []
+  }
+}
